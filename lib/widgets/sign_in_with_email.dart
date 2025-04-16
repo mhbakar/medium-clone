@@ -67,10 +67,10 @@ class SignInWithEmail extends StatelessWidget {
                 ),
                 onPressed: () {
                   Navigator.pushNamed(context, '/homescreen');
-                  // Navigator.push(
-                  //   context,
-                  //   MaterialPageRoute(builder: (context) => Homescreen()),
-                  // );
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (context) => Homescreen()),
+                  );
                 },
                 child: Center(
                     child: Text(
