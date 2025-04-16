@@ -1,6 +1,6 @@
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:hostel/screen/homescreen.dart';
 
 class SignInWithEmail extends StatelessWidget {
   const SignInWithEmail({super.key});
@@ -24,9 +24,40 @@ class SignInWithEmail extends StatelessWidget {
             ),
             Text(
               'Sign in  with email.',
-              style: GoogleFonts.ptSerif(fontSize: 30, color: Colors.white),
+              style: GoogleFonts.ptSerif(
+                  fontSize: 30, color: Colors.grey.shade400),
             ),
-            TextFormField(),
+            Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  'Your email',
+                  style: TextStyle(fontSize: 10, color: Colors.grey[390]),
+                ),
+                SizedBox(
+                  height: 30,
+                  child: TextFormField(
+                    style: TextStyle(height: 0.02),
+                    decoration: InputDecoration(
+                        contentPadding:
+                            EdgeInsets.symmetric(horizontal: 10, vertical: 10),
+                        enabledBorder: OutlineInputBorder(
+                            // borderRadius: BorderRadius.circular(2),
+                            borderSide: BorderSide(color: Colors.black)),
+                        filled: true,
+                        fillColor: const Color.fromARGB(255, 31, 31, 31),
+                        focusedBorder: OutlineInputBorder(
+                            borderRadius: BorderRadius.circular(5),
+                            borderSide: BorderSide(color: Colors.white)),
+                        border: OutlineInputBorder(
+                          borderRadius: BorderRadius.circular(5),
+                        ),
+                        hintText: 'janedoe@gmail.com',
+                        hintStyle: TextStyle(fontSize: 12, color: Colors.grey)),
+                  ),
+                ),
+              ],
+            ),
             SizedBox(
               height: 20,
             ),
@@ -34,7 +65,13 @@ class SignInWithEmail extends StatelessWidget {
                 style: ButtonStyle(
                   backgroundColor: WidgetStateProperty.all<Color>(Colors.green),
                 ),
-                onPressed: () {},
+                onPressed: () {
+                  Navigator.pushNamed(context, '/homescreen');
+                  // Navigator.push(
+                  //   context,
+                  //   MaterialPageRoute(builder: (context) => Homescreen()),
+                  // );
+                },
                 child: Center(
                     child: Text(
                   'Continue',

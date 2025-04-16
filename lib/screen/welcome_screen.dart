@@ -69,7 +69,7 @@ class WelcomeScreen extends StatelessWidget {
             // 🔥 Continue Button
             ElevatedButton(
               onPressed: () {
-                print("Continue Pressed");
+                ("Continue Pressed");
               },
               style: ElevatedButton.styleFrom(
                 backgroundColor: Colors.green,
