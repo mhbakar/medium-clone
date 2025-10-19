@@ -66,10 +66,12 @@ class SignInWithEmail extends StatelessWidget {
                   backgroundColor: WidgetStateProperty.all<Color>(Colors.green),
                 ),
                 onPressed: () {
-                  Navigator.pushNamed(context, '/homescreen');
+                  Navigator.pop(context);
                   Navigator.push(
                     context,
-                    MaterialPageRoute(builder: (context) => Homescreen()),
+                    MaterialPageRoute(
+                      builder: (context) => HomeScreen(),
+                    ),
                   );
                 },
                 child: Center(

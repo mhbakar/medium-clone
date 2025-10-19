@@ -20,9 +20,9 @@ class _SignupOrSigninState extends State<SignupOrSignin> {
   @override
   Widget build(BuildContext context) {
     if (showlogin) {
-      return SignIn(onPressed: togglePages);
+      return SignUp(onPressed: togglePages);
     } else {
-      return SignUp(
+      return SignIn(
         onPressed: togglePages,
       );
     }

@@ -6,7 +6,7 @@ class WelcomeScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // 🔥 Step 1: List of Local Images
+    // Step 1: List of Local Images
     List<String> profileImages = [
       'images/pexels1.jpg',
       'images/pexels2.jpg',

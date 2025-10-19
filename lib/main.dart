@@ -2,9 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:hostel/screen/homescreen.dart';
 // ignore: unused_import
 import 'package:hostel/screen/sign_in.dart';
+import 'package:hostel/screen/sign_up.dart';
 import 'package:hostel/screen/welcome_screen.dart';
+import 'package:hostel/widgets/auth_button_widget.dart';
 import 'package:hostel/widgets/sign_in_with_email.dart';
-import 'package:hostel/widgets/sign_up_with_email.dart';
 import 'package:hostel/widgets/signup_or_signin.dart';
 
 void main() {
@@ -24,11 +25,7 @@ class MyApp extends StatelessWidget {
         scaffoldBackgroundColor: Colors.black,
         // primaryColor: Colors.black
       ),
-      home: SignInWithEmail(),
-      routes: {
-        '/signup': (context) => SignupOrSignin(),
-        '/homescreen': (context) => Homescreen()
-      },
+      home: SignupOrSignin(),
     );
   }
 }

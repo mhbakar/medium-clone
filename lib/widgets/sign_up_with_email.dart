@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:hostel/screen/homescreen.dart';
 
 class SignUpWithEmail extends StatelessWidget {
   const SignUpWithEmail({super.key});
@@ -98,7 +97,7 @@ class SignUpWithEmail extends StatelessWidget {
                             const Color.fromARGB(255, 0, 130, 4)),
                       ),
                       onPressed: () {
-                        Navigator.pushNamed(context, '/homescreen');
+                        Navigator.pop(context);
                       },
                       child: Center(
                           child: Text(
