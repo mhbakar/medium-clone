@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:hostel/screen/homescreen.dart';
+import 'package:hostel/screen/home/feedScreen.dart';
 
 class SignInWithEmail extends StatelessWidget {
   const SignInWithEmail({super.key});
@@ -70,7 +70,7 @@ class SignInWithEmail extends StatelessWidget {
                   Navigator.push(
                     context,
                     MaterialPageRoute(
-                      builder: (context) => HomeScreen(),
+                      builder: (context) => FeedScreen(),
                     ),
                   );
                 },

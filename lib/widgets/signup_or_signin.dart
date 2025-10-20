@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:hostel/screen/sign_in.dart';
-import 'package:hostel/screen/sign_up.dart';
+import 'package:hostel/screen/auth/Sign%20in/sign_in.dart';
+import 'package:hostel/screen/auth/Sign%20up/sign_up.dart';
 
 class SignupOrSignin extends StatefulWidget {
   const SignupOrSignin({super.key});

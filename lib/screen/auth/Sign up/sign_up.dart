@@ -1,15 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:hostel/widgets/sign_in_with_email.dart';
 import 'package:hostel/widgets/auth_button_widget.dart';
+import 'package:hostel/screen/auth/Sign%20up/sign_up_with_email.dart';
 
 // import 'package:google_fonts/google_fonts.dart';
 
-class SignIn extends StatelessWidget {
-  const SignIn({super.key, required this.onPressed});
-
+class SignUp extends StatelessWidget {
+  const SignUp({
+    super.key,
+    required this.onPressed,
+  });
   final VoidCallback? onPressed;
-
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -48,7 +49,7 @@ class SignIn extends StatelessWidget {
                 child: Column(
                   children: [
                     AuthButtons(
-                      label: 'Sign in  with Google',
+                      label: 'Sign up with Google',
                       iconPath: "assets/google1.png",
                       onPressed: () {},
                     ),
@@ -56,7 +57,7 @@ class SignIn extends StatelessWidget {
                       height: 15,
                     ),
                     AuthButtons(
-                      label: 'Sign in with Facebook',
+                      label: 'Sign up with Facebook',
                       iconPath: 'assets/facebook.png',
                       onPressed: () {},
                     ),
@@ -64,7 +65,7 @@ class SignIn extends StatelessWidget {
                       height: 15,
                     ),
                     AuthButtons(
-                      label: 'Sign in with Apple',
+                      label: 'Sign up with Apple',
                       iconPath: "assets/apple-white.png",
                       onPressed: () {},
                     ),
@@ -72,21 +73,13 @@ class SignIn extends StatelessWidget {
                       height: 15,
                     ),
                     AuthButtons(
-                      label: 'Sign in with X',
-                      iconPath: "assets/twitter-white.png",
-                      onPressed: () {},
-                    ),
-                    SizedBox(
-                      height: 15,
-                    ),
-                    AuthButtons(
-                      label: 'Sign in with Email',
+                      label: 'Sign up with Email',
                       iconPath: "assets/mail-white.png",
                       onPressed: () {
                         Navigator.push(
                           context,
                           MaterialPageRoute(
-                              builder: (context) => SignInWithEmail()),
+                              builder: (context) => SignUpWithEmail()),
                         );
                       },
                     ),
@@ -96,21 +89,14 @@ class SignIn extends StatelessWidget {
                     Row(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
-                        Text("Don't have an account?"),
+                        Text('Already have an account?'),
                         TextButton(
                             onPressed: onPressed,
                             child: Text(
-                              'Sign up',
+                              'Sign in',
                               style: TextStyle(color: Colors.green),
                             ))
                       ],
-                    ),
-                    SizedBox(
-                      height: 60,
-                    ),
-                    Text('Forget email or trouble signingin?Get help'),
-                    SizedBox(
-                      height: 40,
                     ),
                     Text(
                       'By signing up,you agree to our Terms of Service and ',
